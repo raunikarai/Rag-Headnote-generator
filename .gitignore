@@ -1,36 +1,35 @@
-# Secrets
+# 🔐 Secrets
 .env
 *.env
 firebase_service_account.json
-credentials.json
 
-# Python
+# 🧠 Python
 __pycache__/
 *.pyc
 
-# Virtual env
+# 📦 Virtual env
 venv/
 .venv/
 
-# Data / ML
-*.csv
-*.pkl
-*.joblib
-models/
-checkpoints/
+# 📊 Data / DB
+data/
+*.db
+*.lance
 
-# Logs
+# 🧪 Output
+output/
+
+# 📁 Logs
 *.log
 
-# OS
+# 💻 OS
 .DS_Store
 Thumbs.db
 
-# IDE
+# ⚙️ IDE
 .vscode/
 .idea/
 
-# Node
+# 🌐 Frontend
 node_modules/
 .next/
-dist/
