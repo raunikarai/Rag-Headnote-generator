@@ -1,0 +1,36 @@
+# Secrets
+.env
+*.env
+firebase_service_account.json
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.venv/
+
+# Data / ML
+*.csv
+*.pkl
+*.joblib
+models/
+checkpoints/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Node
+node_modules/
+.next/
+dist/
