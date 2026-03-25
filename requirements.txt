@@ -1,0 +1,56 @@
+# ===============================
+# Web Framework (Cloud Run)
+# ===============================
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+
+# ===============================
+# PDF Ingestion & Parsing
+# ===============================
+pdfplumber==0.11.4
+pillow==9.5.0
+python-docx==1.2.0
+pytesseract==0.3.13
+
+# ===============================
+# Text Processing
+# ===============================
+regex==2023.12.25
+nltk==3.8.1
+
+# ===============================
+# Embeddings (Local, Zero Cost)
+# ===============================
+sentence-transformers==2.3.1
+torch>=2.0.0
+numpy>=1.24.0
+
+# ===============================
+# Vector Database (Approved Stack)
+# ===============================
+lancedb==0.20.0
+pyarrow>=16.0.0
+
+# ===============================
+# Data Validation / Schemas
+# ===============================
+pydantic==2.6.1
+
+# ===============================
+# Utilities
+# ===============================
+python-dotenv==1.0.1
+tqdm==4.66.1
+psycopg2-binary==2.9.9
+
+# ===============================
+# Gemini LLM (NEXT STEP)
+# ===============================
+google-generativeai==0.4.1
+
+# ===============================
+# Firebase Auth (NEXT STEP)
+# ===============================
+firebase-admin==6.4.0
+python-multipart
+python-dotenv==1.0.1

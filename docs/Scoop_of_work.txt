@@ -1,0 +1,86 @@
+MADRAS HIGH COURT
+NOTICE INVITING TENDERS FOR AWARD OF CONTRACT
+FOR PREPARATION OF HEAD NOTES FOR JUDGMENTS /
+ORDERS OF MADRAS HIGH COURT AND SUPREME
+COURT
+1.Scope of Work
+1.1 Introduction
+The Madras High Court (hereinafter referred to as “MHC” or “Purchaser”)
+intends to modernize and standardize the publication of Judicial decisions through
+an automated, Artificial-Intelligence-based Head notes Generation System (“Head
+notes-as-a-Service”).
+The objective of this initiative is to ensure uniform, neutral, and timely generation
+of head notes and judgment summaries directly from MHC’s judgments, enabling
+enhanced access, searchability, and legal research across all benches of the Court.
+The system shall operate as a secure software platform that automates the creation
+of headnotes and thematic summaries, extracts relevant legal and factual
+information from judgments, verifies statutory and precedent citations, and
+produces final formatted outputs suitable for official and public dissemination.
+The project forms part of the Court’s broader digital transformation and is intended
+to serve as the authoritative mechanism for generating structured head notes and
+summaries for all judgments, both historical and prospective.
+The selected Agency/Company/Vendor shall provide and operate an AI-based
+platform for the generation of neutral head notes, thematic summaries, and
+structured outputs from judgments of the Madras High Court.
+
+1.2 Functional Requirements
+1.2.1 Judgment Ingestion and Pre-Processing
+a. Accept input in PDF and DOC/DOCX formats.
+b. Perform Vision AI analysis or OCR for scanned documents.
+c. Validate file integrity and prevent duplication.
+1.2.2 Automated Head note Generation
+a. Automatically generate neutral head notes grouped by statute, issue,
+maxim, and precedents.
+b. Each head note shall include:
+i.
+
+Issue(s) for determination.
+
+ii.
+
+Material facts.
+
+iii.
+
+Statutory provisions and legal principles applied.
+
+iv.
+
+Findings and ratio decidendi.
+
+v.
+
+Cited authorities and precedents with thorough citation crossverification.
+
+vi.
+
+Bench composition and outcome.
+
+c. Head notes as Output shall conform to the established Supreme Court
+Headnote (available in https://scr.sci.gov.in/scrsearch/ ).
+1.2.3 Summarisation of Judgment
+a. Generate a thematic summary using the IRAC/CREAC model (Issue,
+Rule, Application, Conclusion).
+b. Preserve the essence and factual accuracy of the judgment.
+
+1.2.4 Metadata Extraction
+a. Extract structured information such as case number, parties, counsel,
+coram, reservation/pronouncement dates, outcome, statutes,
+precedents, and keywords.
+b. Outputs to be available only as part of the generated PDF and DOCX.
+documents.
+1.2.5 Knowledge Graph
+a. Construct a graph of all the elements including facts, key legal
+principles, maxims, statutes, issues, counsels, and precedents.
+1.2.6 Human-in-the-Loop Quality Check
+a. Randomised quality check of processed head notes by human
+reviewers to ensure correctness and completeness.
+b. All checks to be logged.
+1.2.7 API and SDKs
+a. Provide standard APIs and SDKs solely for exchange of head notes
+and related outputs with MHC systems.
+
+1.2.8 Output Formats
+a. Final deliverables to be produced in PDF, DOCX or HTML format.
+
+
